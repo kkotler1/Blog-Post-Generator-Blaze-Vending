@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: blog-cli
+Version: 1.0.0
+Summary: CLI tool to generate SEO-optimized blog posts for Blaze Vending
+Requires-Python: >=3.9
+Requires-Dist: anthropic>=0.39.0
+Requires-Dist: openai>=1.50.0
+Requires-Dist: click>=8.1.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: requests>=2.31.0

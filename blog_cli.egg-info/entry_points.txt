@@ -1,0 +1,2 @@
+[console_scripts]
+blog = blog_cli.cli:main
