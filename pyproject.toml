@@ -20,4 +20,4 @@ dependencies = [
 blog = "blog_cli.cli:main"
 
 [tool.setuptools.packages.find]
-where = ["."]
+where = ["src"]
